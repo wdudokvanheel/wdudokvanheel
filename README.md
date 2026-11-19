@@ -1,4 +1,9 @@
-[![Wesley Dudok van Heel - Freelance Software Engineer](banner.png)](https://www.wdudokvanheel.nl)
+<a href="https://www.wdudokvanheel.nl">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+<img src="banner.png" alt="Wesley Dudok van Heel - Freelance Software Engineer">
+</picture>
+</a>
 
 <p align="center">
 <a href="https://www.wdudokvanheel.nl">Portfolio</a> | <a href="https://www.upwork.com/freelancers/~010a4eeb4eb1e9a753">Hire me on Upwork</a><br>
@@ -7,7 +12,7 @@ Over 1k billed hours | 100% Job Success rating
 
 ---
 
-### Apps I built
+![Apps I built](headers/apps-built.png)
 
 - **[Bikely](https://apps.apple.com/nl/app/bikely/id1403968600)** ([Android](https://play.google.com/store/apps/details?id=no.source.safebikely)) - Bike locker rental app with 1000s of lockers across Europe.
 - **[Shaghlaty](https://apps.apple.com/us/app/shaghlaty/id1487781755)** ([Android](https://play.google.com/store/apps/details?id=com.shaghlaty.ecommerce)) - Iraq's leading E-commerce app with 500k+ users.
@@ -24,13 +29,13 @@ Over 1k billed hours | 100% Job Success rating
 - **[Care Chords](https://github.com/wdudokvanheel/care-chords)** - Baby monitor with Spotify playback. [Opensource](https://github.com/wdudokvanheel/care-chords).
 - **[Tiny Baby Care](https://github.com/wdudokvanheel/baby-care)** - Track and share your baby's sleep and feedings. [Opensource](https://github.com/wdudokvanheel/baby-care).
 
-### Apps I work(ed) on
+![Apps I work(ed) on](headers/apps-worked-on.png)
 
 - **[Mjølnir](https://mjolnirapp.com/)** ([Swedish](https://apps.apple.com/us/app/mj%C3%B8lnir-swedish/id6473294617) · [Norwegian](https://apps.apple.com/us/app/mj%C3%B8lnir-norwegian/id1612479823)) - Science backed language learning app.
 - **[De Buurtmarkt](https://apps.apple.com/nl/app/buurtmarkt/id6814972851)** ([Android](https://play.google.com/store/apps/details?id=com.debuurtmarkt)) - Discover and order from local food shops.
 - **[Pura](https://apps.apple.com/us/app/pura-toxic-product-scanner/id6770240202)** - Scan a product for an ingredient safety score.
 
-**My applications, tools & libraries**
+![My applications, tools & libraries](headers/tools.png)
 
 - **[Aletheia](https://github.com/wdudokvanheel/aletheia)** - Fast & lightweight project browser and editor for macOS featuring a custom MD renderer.
 - **[OpenAudient](https://github.com/wdudokvanheel/open-audient)** - Native macOS mixer for Audient USB audio interfaces.
@@ -40,7 +45,7 @@ Over 1k billed hours | 100% Job Success rating
 - **[Project Stats Tool](https://github.com/wdudokvanheel/pstatool)** - Generate code statistics charts for GitHub repositories.
 - **[Aseprite Installer](https://github.com/wdudokvanheel/aseprite-installer-mac)** - Build and install Aseprite on Apple Silicon Macs.
 
-**Games & experiments**
+![Games & experiments](headers/games.png)
 
 - **[Ladderszat](https://github.com/wdudokvanheel/ladderszat)** - 2D browser platformer with custom pixel art.
 - **[CHIP-8 Interpreter](https://github.com/wdudokvanheel/rust-chip8)** ([Play](https://chip8.wdudokvanheel.nl/)) - Play CHIP-8 games in the browser.
