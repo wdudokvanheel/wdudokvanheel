@@ -1,6 +1,5 @@
 <a href="https://www.wdudokvanheel.nl">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
 <img src="banner.png" alt="Wesley Dudok van Heel - Freelance Software Engineer">
 </picture>
 </a>
