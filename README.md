@@ -19,7 +19,7 @@ Over 1k billed hours | 100% Job Success rating
 - **[PicSolve](https://apps.apple.com/us/app/picsolve/id1663963725)** - AI camera app that solves problems from a photo.
 - **[Cally](https://apps.apple.com/ua/app/cally-calorie-scanner/id6475792845)** - Calorie tracker that scans your food with the camera.
 - **[King of Popquiz](https://apps.apple.com/us/app/king-of-popquiz-for-spotify/id6760858302)** - Music quiz party game for Spotify.
-- **[De Vrijeschool](https://apps.apple.com/app/de-vrijeschool/id6842403401)** - App about Waldorf education in the Netherlands.
+- **[De Vrijeschool](https://apps.apple.com/app/de-vrijeschool/id6842403401)** ([Android](https://play.google.com/store/apps/details?id=nl.bitechular.vrijeschool)) - App about Waldorf education in the Netherlands.
 
 <!-- -->
 
